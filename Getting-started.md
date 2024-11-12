@@ -1,3 +1,4 @@
+
 This guide will show you how to set up and configure QGIS ETL to run jobs.
 At the end, the system will be configured to run a simple job, performing an ETL task - loading, manipulating, and writing data.
 
@@ -28,7 +29,7 @@ The first 6 elements are required - if they are not set correctly, the applicati
 
 Qgs_PrefixPath and QGIS_Plugin_Path can be derived from the same location - the location of your QGIS installation. Depending on how you have installed QGIS, this path may be placed in different locations. When you have found it, navigate to the plugin folder like this:
 
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qgis settings.png"> 
+<img src="https://github.com/QGEEKS/Q-ETL/blob/ressources/images/quickstart/qgis settings.png"> 
 
 \
 Both can be derived from this location:\
@@ -51,7 +52,7 @@ These can be any folder, in this example, we will put both into c:/temp:
 "TempFolder" : "c:/temp/",
 
 Now the settings file is completed with the required data.
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_filled.png"> 
+<img src="https://github.com/QGEEKS/Q-ETL/blob/ressources/images/quickstart/settings_filled.png"> 
 
 \
 ### Step 3 - The python project file.
@@ -154,7 +155,7 @@ writer.geopackage(reprojectedlayer,'Busstops','c:/temp/fynbus.gpkg',True)
 
 \
 Now, the code looks like this:
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode2.png"> 
+<img src="https://github.com/QGEEKS/Q-ETL/blob/ressources/images/quickstart/vscode2.png"> 
 
 \
 Now, let's call our MyProject.cmd file, and wait for it to finish. It won't take long, the QGIS engine is super fast.
